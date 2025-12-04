@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+- 🙂 I’m a designer, visual artist and developer from 🇧🇷 Rio de Janeiro
+- 😎 +20 years of web design, +15 years of interactive installations
+- 🔭 Running [Tekne Studio](https://tekne.studio/) — immersive experiences & creative tech
+- 🏛️ Co-founder of [MUSEU.XYZ](https://museu.xyz), a virtual museum for Brazilian digital art
+- 🎓 Teaching TouchDesigner since 2015 via [Visual Flow](https://visualflow.marlus.com)
+- 🍄 Exploring where nature meets algorithms
+- 🌱 Currently learning how to vibe code effectively 😅
+- 💬 Ask me about TouchDesigner, Frontend, Svelte, WebGL
+- 📫 How to reach me: [instagram](https://www.instagram.com/marlus.xyz), [linkedin](https://www.linkedin.com/in/sulram/), [behance](https://be.net/marlus), [twitter](https://x.com/marlus)
+
 <!--
 **sulram/sulram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
