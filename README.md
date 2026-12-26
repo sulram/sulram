@@ -8,7 +8,7 @@
 - 🍄 Exploring where nature meets algorithms
 - 🌱 Currently learning how to vibe code effectively 😅
 - 💬 Ask me about TouchDesigner, Frontend, Svelte, WebGL
-- 📫 How to reach me: [instagram](https://www.instagram.com/marlus.xyz), [linkedin](https://www.linkedin.com/in/sulram/), [behance](https://be.net/marlus), [twitter](https://x.com/marlus)
+- 📫 How to reach me: [marlus.com](https://marlus.com), [instagram](https://www.instagram.com/marlus.xyz), [linkedin](https://www.linkedin.com/in/sulram/), [behance](https://be.net/marlus), [twitter](https://x.com/marlus)
 
 <!--
 **sulram/sulram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
